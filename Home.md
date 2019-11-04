@@ -66,5 +66,13 @@ Now a URL is generated so that we can access our application using the URL.
 
 ![](https://github.com/SriSaiNikhilKantipudi/pug-lab/blob/master/d.PNG)
 
+-> https://lab10-ase.herokuapp.com
+
+The output can be
+
+
+![](https://github.com/SriSaiNikhilKantipudi/pug-lab/blob/master/11.png)
+
+
 
 
